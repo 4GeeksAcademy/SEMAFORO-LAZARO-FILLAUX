@@ -1,11 +1,77 @@
-/* 
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
 
-*/
+#app {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin-bottom: 100em;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    background-color: #333;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.light {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    opacity: 1;
+}
+
+
+
+.a {
+    background-color: red;
+    opacity: 1;
+}
+
+.b {
+    background-color: yellow;
+}
+
+.c {
+    background-color: green;
+}
+
+#sem {
+    display: flex;
+    justify-content: center;      
+    align-items: center;                         
+    margin-top: 5px;          
+}
+
+#sem h1 {
+    margin: 0;                    
+    text-align: center;       
+    font-size: 90px;
+}
+
+
+
+
+.letra-roja {
+    color: red;
+}
+
+.letra-azul {
+    color: blue;
+}
+
+.letra-verde {
+    color: green;
+}
+
+.letra-naranja {
+    color: orange;
+}
+
+.letra-morada {
+    color: purple;
+}
